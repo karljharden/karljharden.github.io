@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://karljharden.github.io/</loc>
     <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
+      <image:title>Karl Harden</image:title>
+      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://karljharden.github.io/about.html</loc>
@@ -27,5 +32,23 @@
   <url>
     <loc>https://karljharden.github.io/smile-anyway-joy-is-a-choice-too.html</loc>
     <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/2167F012-C123-4B78-9EF4-6AE88989CEFF-photo-284FC701-82B7-4C66-87BE-75525905177D.jpg</image:loc>
+      <image:title>Karl Harden</image:title>
+      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/get-the-message-not-the-messenger.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/get-the-message-letter-card.jpg</image:loc>
+      <image:title>Get the Message, Not the Messenger — Karl Harden</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://karljharden.github.io/2167F012-C123-4B78-9EF4-6AE88989CEFF-photo-284FC701-82B7-4C66-87BE-75525905177D.jpg</image:loc>
+      <image:title>Karl Harden</image:title>
+      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
+    </image:image>
   </url>
 </urlset>
