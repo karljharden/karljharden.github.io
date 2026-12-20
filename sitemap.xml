@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://karljharden.github.io/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
       <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
+      <image:caption>Karl Harden — author of Karl Versus Casper</image:caption>
     </image:image>
   </url>
   <url>
@@ -22,372 +22,331 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
-    <loc>https://karljharden.github.io/the-only-thing-guaranteed.html</loc>
+    <loc>https://karljharden.github.io/the-only-thing-guaranteed-is-change.html</loc>
     <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://karljharden.github.io/letter.html</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://karljharden.github.io/smile-anyway-joy-is-a-choice-too.html</loc>
-    <lastmod>2026-12-19</lastmod>
-    <image:image>
-      <image:loc>https://karljharden.github.io/2167F012-C123-4B78-9EF4-6AE88989CEFF-photo-284FC701-82B7-4C66-87BE-75525905177D.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://karljharden.github.io/get-the-message-not-the-messenger.html</loc>
-    <lastmod>2026-12-19</lastmod>
-    <image:image>
-      <image:loc>https://karljharden.github.io/get-the-message-letter-card.jpg</image:loc>
-      <image:title>Get the Message, Not the Messenger — Karl Harden</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://karljharden.github.io/2167F012-C123-4B78-9EF4-6AE88989CEFF-photo-284FC701-82B7-4C66-87BE-75525905177D.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://karljharden.github.io/all-heroes-dont-wear-a-cape.html</loc>
-    <lastmod>2026-12-19</lastmod>
-  </url>
-  <url>
-    <loc>https://karljharden.github.io/healing-starts-the-day-you-decide-to-begin.html</loc>
-    <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
       <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://karljharden.github.io/freedom-is-living-life-on-your-own-terms.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://karljharden.github.io/real-friends-carry-you-when-you-cant-carry-yourself.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://karljharden.github.io/keep-going-when-nobody-is-watching.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://karljharden.github.io/your-purpose-is-bigger-than-your-past.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://karljharden.github.io/request-a-story.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://karljharden.github.io/start-where-you-stand.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://karljharden.github.io/start-where-you-stand.jpg</image:loc>
-      <image:title>Start Where You Stand</image:title>
-      <image:caption>Start Where You Stand — a story by Karl Harden.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://karljharden.github.io/your-story-isnt-over-yet.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://karljharden.github.io/your-story-isnt-over-yet.jpg</image:loc>
-      <image:title>Your Story Isn't Over Yet</image:title>
-      <image:caption>Your Story Isn't Over Yet — a story by Karl Harden.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://karljharden.github.io/give-yourself-grace.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://karljharden.github.io/give-yourself-grace.jpg</image:loc>
-      <image:title>Give Yourself Grace</image:title>
-      <image:caption>Give Yourself Grace — a story by Karl Harden.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
+      <image:caption>Karl Harden — author of Karl Versus Casper</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://karljharden.github.io/a-letter-to-anyone-starting-over.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://karljharden.github.io/a-letter-to-anyone-starting-over.jpg</image:loc>
-      <image:title>A Letter to Anyone Starting Over</image:title>
-      <image:caption>A Letter to Anyone Starting Over — a story by Karl Harden.</image:caption>
-    </image:image>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
       <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
+      <image:caption>Karl Harden — author of Karl Versus Casper</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://karljharden.github.io/strong-enough-to-ask-for-help.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://karljharden.github.io/strong-enough-to-ask-for-help.jpg</image:loc>
-      <image:title>Strong Enough to Ask for Help</image:title>
-      <image:caption>Strong Enough to Ask for Help — a story by Karl Harden.</image:caption>
-    </image:image>
+    <loc>https://karljharden.github.io/smile-anyway.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
       <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
+      <image:caption>Karl Harden — author of Karl Versus Casper</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/get-the-message-out.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
+      <image:title>Karl Harden</image:title>
+      <image:caption>Karl Harden — author of Karl Versus Casper</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/all-heroes-dont-wear-capes.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
+      <image:title>Karl Harden</image:title>
+      <image:caption>Karl Harden — author of Karl Versus Casper</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/healing-starts-when-the-hiding-stops.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
+      <image:title>Karl Harden</image:title>
+      <image:caption>Karl Harden — author of Karl Versus Casper</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/freedom-is-a-decision.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
+      <image:title>Karl Harden</image:title>
+      <image:caption>Karl Harden — author of Karl Versus Casper</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/real-friends-stay.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
+      <image:title>Karl Harden</image:title>
+      <image:caption>Karl Harden — author of Karl Versus Casper</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/keep-going.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
+      <image:title>Karl Harden</image:title>
+      <image:caption>Karl Harden — author of Karl Versus Casper</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/your-purpose-is-bigger-than-your-pain.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
+      <image:title>Karl Harden</image:title>
+      <image:caption>Karl Harden — author of Karl Versus Casper</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/request-a-story.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/start-where-you-stand.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-16-start-where-you-stand.jpg</image:loc>
+      <image:title>Start Where You Stand</image:title>
+      <image:caption>Karl Harden on starting right where you are</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/your-story-isnt-over.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-16-your-story-isnt-over.jpg</image:loc>
+      <image:title>Your Story Isn't Over</image:title>
+      <image:caption>Karl Harden on hope when a chapter feels finished</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/give-yourself-grace.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-16-give-yourself-grace.jpg</image:loc>
+      <image:title>Give Yourself Grace</image:title>
+      <image:caption>Karl Harden on grace for the days that feel heavy</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/a-letter-to-anyone-starting-over.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-17-letter-to-anyone-starting-over.jpg</image:loc>
+      <image:title>A Letter to Anyone Starting Over</image:title>
+      <image:caption>Karl Harden on starting over with hope</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/strong-enough-to-keep-going.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-17-strong-enough-to-keep-going.jpg</image:loc>
+      <image:title>Strong Enough to Keep Going</image:title>
+      <image:caption>Karl Harden on strength that keeps showing up</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://karljharden.github.io/built-from-broken-pieces.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
-      <image:loc>https://karljharden.github.io/built-from-broken-pieces.jpg</image:loc>
-      <image:title>Built From Broken Pieces</image:title>
-      <image:caption>Built From Broken Pieces — a story by Karl Harden.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-17-built-from-broken-pieces.jpg</image:loc>
+      <image:title>Built from Broken Pieces</image:title>
+      <image:caption>Karl Harden on rebuilding from what broke</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://karljharden.github.io/the-comeback-is-quiet.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
-      <image:loc>https://karljharden.github.io/the-comeback-is-quiet.jpg</image:loc>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-17-the-comeback-is-quiet.jpg</image:loc>
       <image:title>The Comeback Is Quiet</image:title>
-      <image:caption>The Comeback Is Quiet — a story by Karl Harden.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
+      <image:caption>Karl Harden on comebacks that begin in silence</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://karljharden.github.io/plant-seeds-you-may-never-sit-under.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://karljharden.github.io/plant-seeds-of-kindness.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
-      <image:loc>https://karljharden.github.io/plant-seeds-you-may-never-sit-under.jpg</image:loc>
-      <image:title>Plant Seeds You May Never Sit Under</image:title>
-      <image:caption>Plant Seeds You May Never Sit Under — a story by Karl Harden.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-17-plant-seeds-of-kindness.jpg</image:loc>
+      <image:title>Plant Seeds of Kindness</image:title>
+      <image:caption>Karl Harden on kindness that keeps growing</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://karljharden.github.io/you-are-worth-the-work.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://karljharden.github.io/worth-the-work.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <image:image>
-      <image:loc>https://karljharden.github.io/you-are-worth-the-work.jpg</image:loc>
-      <image:title>You Are Worth the Work</image:title>
-      <image:caption>You Are Worth the Work — a story by Karl Harden.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-18-worth-the-work.jpg</image:loc>
+      <image:title>Worth the Work</image:title>
+      <image:caption>Karl Harden on work that is worth the effort</image:caption>
     </image:image>
   </url>
-
   <url>
-    <loc>https://karljharden.github.io/forgive-and-walk-free.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://karljharden.github.io/forgiveness-is-a-door-not-a-wall.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <image:image>
-      <image:loc>https://karljharden.github.io/forgive-and-walk-free.jpg</image:loc>
-      <image:title>Forgive and Walk Free</image:title>
-      <image:caption>Forgive and Walk Free — a story by Karl Harden.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-18-forgiveness-door.jpg</image:loc>
+      <image:title>Forgiveness Is a Door, Not a Wall</image:title>
+      <image:caption>A wooden door opening onto a bright blue sky, a picture of forgiveness</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://karljharden.github.io/a-letter-to-the-man-i-used-to-be.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <image:image>
-      <image:loc>https://karljharden.github.io/a-letter-to-the-man-i-used-to-be.jpg</image:loc>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-18-letter-to-the-man-i-used-to-be.jpg</image:loc>
       <image:title>A Letter to the Man I Used to Be</image:title>
-      <image:caption>A Letter to the Man I Used to Be — a story by Karl Harden.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
+      <image:caption>A young man in a blue denim jacket seen from behind, looking out over the Chicago skyline</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://karljharden.github.io/turn-your-test-into-a-testimony.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <image:image>
-      <image:loc>https://karljharden.github.io/turn-your-test-into-a-testimony.jpg</image:loc>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-18-turn-your-test-into-a-testimony.jpg</image:loc>
       <image:title>Turn Your Test into a Testimony</image:title>
-      <image:caption>Turn Your Test into a Testimony — a story by Karl Harden.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
+      <image:caption>A winding road stretching toward a distant horizon under a cloudy sky</image:caption>
     </image:image>
   </url>
-<url>
-<loc>https://karljharden.github.io/to-anyone-who-is-changing.html</loc>
-<lastmod>2026-12-20</lastmod>
-<image:image>
-<image:loc>https://karljharden.github.io/butterfly-rising.jpg</image:loc>
-<image:title>To Anyone Who Is Changing</image:title>
-<image:caption>A monarch butterfly rising above a caterpillar and an empty chrysalis at sunrise.</image:caption>
-</image:image>
-<image:image>
-<image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-<image:title>Karl Harden</image:title>
-<image:caption>Karl Versus Casper, coming soon.</image:caption>
-</image:image>
-</url>
-
+  <url>
+    <loc>https://karljharden.github.io/to-anyone-changing-their-life.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-19-to-anyone-changing-their-life.jpg</image:loc>
+      <image:title>To Anyone Changing Their Life</image:title>
+      <image:caption>Karl Harden on change that starts with one honest step</image:caption>
+    </image:image>
+  </url>
   <url>
     <loc>https://karljharden.github.io/faith-that-stands-in-the-rain.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
-      <image:loc>https://karljharden.github.io/faith-that-stands-in-the-rain.jpg</image:loc>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-19-faith-that-stands-in-the-rain.jpg</image:loc>
       <image:title>Faith That Stands in the Rain</image:title>
-      <image:caption>Faith That Stands in the Rain — a story by Karl Harden.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
+      <image:caption>An open umbrella over a cobblestone street in the rain</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://karljharden.github.io/show-up-on-the-hard-days.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
-      <image:loc>https://karljharden.github.io/show-up-on-the-hard-days.jpg</image:loc>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-19-show-up-on-the-hard-days.jpg</image:loc>
       <image:title>Show Up on the Hard Days</image:title>
-      <image:caption>Show Up on the Hard Days — a story by Karl Harden.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
+      <image:caption>Karl Harden on showing up when the days are hard</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://karljharden.github.io/be-kind-on-purpose.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
-      <image:loc>https://karljharden.github.io/be-kind-on-purpose.jpg</image:loc>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-19-be-kind-on-purpose.jpg</image:loc>
       <image:title>Be Kind on Purpose</image:title>
-      <image:caption>Be Kind on Purpose — a story by Karl Harden.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
-      <image:title>Karl Harden</image:title>
-      <image:caption>Karl Harden — author of Karl Versus Casper, coming soon.</image:caption>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://karljharden.github.io/forgiveness-is-a-door-you-open-from-the-inside.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://karljharden.github.io/forgiveness-is-a-door-you-open-from-the-inside.jpg</image:loc>
-      <image:title>Forgiveness Is a Door You Open From the Inside</image:title>
-      <image:caption>Forgiveness Is a Door You Open From the Inside — a story by Karl Harden.</image:caption>
+      <image:caption>Karl Harden on kindness chosen on purpose</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://karljharden.github.io/morning-mercy-wipes-the-slate-clean.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://karljharden.github.io/forgiveness-is-a-door-not-a-wall.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
-      <image:loc>https://karljharden.github.io/morning-mercy-wipes-the-slate-clean.jpg</image:loc>
-      <image:title>Morning Mercy Wipes the Slate Clean</image:title>
-      <image:caption>Morning Mercy Wipes the Slate Clean — a story by Karl Harden.</image:caption>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-19-forgiveness-is-a-door-not-a-wall.jpg</image:loc>
+      <image:title>Forgiveness Is a Door, Not a Wall</image:title>
+      <image:caption>A wooden door opening onto a bright blue sky, a picture of forgiveness</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://karljharden.github.io/get-up-one-more-time-than-you-fall.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://karljharden.github.io/morning-mercy.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
-      <image:loc>https://karljharden.github.io/get-up-one-more-time-than-you-fall.jpg</image:loc>
-      <image:title>Get Up One More Time Than You Fall</image:title>
-      <image:caption>Get Up One More Time Than You Fall — a story by Karl Harden.</image:caption>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-19-morning-mercy.jpg</image:loc>
+      <image:title>Morning Mercy</image:title>
+      <image:caption>Karl Harden on mercy that meets the morning</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://karljharden.github.io/count-blessings-in-the-storm.html</loc>
+    <loc>https://karljharden.github.io/get-up-one-more-time.html</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
-      <image:loc>https://karljharden.github.io/count-blessings-in-the-storm.jpg</image:loc>
-      <image:title>Count Blessings in the Storm</image:title>
-      <image:caption>Purple and pink sunset settling calm over the sea</image:caption>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-20-get-up-one-more-time.jpg</image:loc>
+      <image:title>Get Up One More Time</image:title>
+      <image:caption>A winding road stretching toward a distant horizon under a cloudy sky</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/count-your-blessings.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-19-count-your-blessings.jpg</image:loc>
+      <image:title>Count Your Blessings</image:title>
+      <image:caption>A red autumn maple leaf, a reminder to count your blessings</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://karljharden.github.io/slow-is-still-moving.html</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
-      <image:loc>https://karljharden.github.io/slow-is-still-moving.jpg</image:loc>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-20-slow-is-still-moving.jpg</image:loc>
       <image:title>Slow Is Still Moving</image:title>
-      <image:caption>Seashells resting on golden sand by the shore</image:caption>
+      <image:caption>A slow-moving river winding through autumn trees</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://karljharden.github.io/let-it-go-so-you-can-grow.html</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
-      <image:loc>https://karljharden.github.io/let-it-go-so-you-can-grow.jpg</image:loc>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-20-let-it-go-so-you-can-grow.jpg</image:loc>
       <image:title>Let It Go So You Can Grow</image:title>
-      <image:caption>Palm tree leaning over a golden beach at sunset</image:caption>
+      <image:caption>Karl Harden on letting go so you can grow</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/river-stones-patience-smooths-what-pressure-starts.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-17-river-stones.jpg</image:loc>
+      <image:title>Karl Harden on River Stones: Patience Smooths What Pressure Starts</image:title>
+      <image:caption>A clear mountain lake with stones along the shore and rocky peaks rising on both sides</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/iron-sharpens-iron.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-17-iron-granite-cliff.jpg</image:loc>
+      <image:title>Iron Sharpens Iron: Mentoring the Next Generation</image:title>
+      <image:caption>A grooved gray rock face with moss in the cracks and evergreen trees along the top</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/keep-swimming-upstream.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-17-salmon-leaping-waterfall.jpg</image:loc>
+      <image:title>Keep Swimming Upstream</image:title>
+      <image:caption>A salmon leaping up a waterfall on its way to its spawning ground</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/rare-winter-guests-on-the-chicago-lakefront.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/weekday-2026-12-16-chicago-lakefront.jpg</image:loc>
+      <image:title>Rare Winter Guests on the Chicago Lakefront</image:title>
+      <image:caption>Chicago skyline across Lake Michigan, seen from the Montrose Point Bird Sanctuary under a cloudy sky</image:caption>
     </image:image>
   </url>
 </urlset>
