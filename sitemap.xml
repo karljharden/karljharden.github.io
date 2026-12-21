@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://karljharden.github.io/</loc>
+    <loc>https://karlharden.github.io/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
@@ -352,6 +352,60 @@
       <image:loc>https://karljharden.github.io/forgive-and-walk-free.jpg</image:loc>
       <image:title>Forgive and Walk Free</image:title>
       <image:caption>Calm ocean at sunset</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/wisdom-is-what-the-hard-days-teach-you.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/2026-12-19-free-wisdom1.jpg</image:loc>
+      <image:title>Wisdom Is What the Hard Days Teach You</image:title>
+      <image:caption>Friends laughing and celebrating together at a Christmas party</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/kindness-costs-nothing-and-changes-everything.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/2026-12-15-bunnies-garden.jpg</image:loc>
+      <image:title>Kindness Costs Nothing and Changes Everything</image:title>
+      <image:caption>Three bunnies resting in a sunny garden</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/patience-is-strength-in-disguise.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/2026-12-15-puppies-golden-pile.jpg</image:loc>
+      <image:title>Patience Is Strength in Disguise</image:title>
+      <image:caption>A pile of golden retriever puppies</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/from-today-on-im-putting-myself-first.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/2026-12-15-chicago-skyline-dusk.jpg</image:loc>
+      <image:title>From Today On, I'm Putting Myself First</image:title>
+      <image:caption>The Chicago skyline at dusk, reflected in the water</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/honesty-sets-you-free-to-grow.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/2026-12-15-be-yourself-sign.jpg</image:loc>
+      <image:title>Honesty Sets You Free to Grow</image:title>
+      <image:caption>A painted sign that reads 'Be yourself'</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://karljharden.github.io/forgiveness-is-how-you-get-free.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image>
+      <image:loc>https://karljharden.github.io/2026-12-15-hands-sunset-ocean.jpg</image:loc>
+      <image:title>Forgiveness Is How You Get Free</image:title>
+      <image:caption>Two people holding hands at sunset over the ocean</image:caption>
     </image:image>
   </url>
 </urlset>
