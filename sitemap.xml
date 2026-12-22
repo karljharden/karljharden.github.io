@@ -14,6 +14,8 @@
                 <loc>https://karljharden.github.io/nobody-hands-you-a-new-life.html</loc>
                 <lastmod>2026-12-22</lastmod>
         </url>
+        
+        
         <url>
                 <loc>https://karljharden.github.io/the-streets-taught-me-everything-except-how-to-live.html</loc>
                 <lastmod>2026-12-22</lastmod>
@@ -33,8 +35,7 @@
   </url>
   <url>
     <loc>https://karljharden.github.io/talks.html</loc>
-    <lastmod>2026-12-13</lastmod>
-    <image:image>
+    <lastmod>2026-12-13</lastmod>    <image:image>
       <image:loc>https://karljharden.github.io/karl-harden.jpg</image:loc>
       <image:title>Karl Harden</image:title>
       <image:caption>Karl Harden — author of Karl Versus Casper</image:caption>
@@ -59,8 +60,7 @@
   </url>
   <url>
     <loc>https://karljharden.github.io/a-letter-to-anyone-starting-over.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <image:image>
+    <lastmod>2026-12-14</lastmod>    <image:image>
       <image:loc>https://karljharden.github.io/a-letter-to-anyone-starting-over.jpg</image:loc>
       <image:title>A Letter to Anyone Starting Over</image:title>
       <image:caption>Sun rays over the ocean</image:caption>
@@ -671,4 +671,14 @@
 <image:title>Love Found Me When I Wasn't Worth Finding</image:title>
 </image:image>
 </url>
+
+  <url>
+    <loc>https://karlharden.com/tell-the-truth-before-you-build-anything-else.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image>
+      <image:loc>https://karlharden.com/tell-the-truth-before-you-build-anything-else.jpg</image:loc>
+      <image:title>Tell the Truth Before You Build Anything Else</image:title>
+      <image:caption>Four young women of different backgrounds hugging and laughing together outdoors</image:caption>
+    </image:image>
+  </url>
 </urlset>
