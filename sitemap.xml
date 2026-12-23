@@ -24,6 +24,10 @@
                 <loc>https://karlharden.com/a-man-is-not-where-he-started.html</loc>
                 <lastmod>2026-12-22</lastmod>
         </url>
+        <url>
+                <loc>https://karlharden.com/here-and-now.html</loc>
+                <lastmod>2026-12-23</lastmod>
+        </url>
   <url>
     <loc>https://karlharden.com/about.html</loc>
     <lastmod>2026-12-13</lastmod>
@@ -399,6 +403,7 @@
     <image:image>
       <image:loc>https://karlharden.com/2026-12-15-chicago-skyline-dusk.jpg</image:loc>
       <image:title>From Today On, I'm Putting Myself First</image:title>
+            
       <image:caption>The Chicago skyline at dusk, reflected in the water</image:caption>
     </image:image>
   </url>
