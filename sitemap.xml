@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
+  
+        <url><loc>https://karlharden.com/admittance.html</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://karlharden.com/2026-12-24-admittance-confessions-final.jpg</image:loc><image:title>Admittance</image:title></image:image></url><url>
     <loc>https://karlharden.com/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
