@@ -827,4 +827,11 @@
         <loc>https://karlharden.com/i-answered-every-call.html</loc>
         <lastmod>2026-12-24</lastmod>
 </url>
+  <url>
+    <loc>https://karlharden.com/the-best-gift-never-came-in-a-box.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://karlharden.com/the-best-gift-never-came-in-a-box.jpg</image:loc>
+    </image:image>
+  </url>
 </urlset>
