@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        <url><loc>https://karlharden.com/touch.html</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://karlharden.com/touch.jpg</image:loc><image:title>TOUCH</image:title></image:image></url>
         <url><loc>https://karlharden.com/sleeping-with-the-enemy.html</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://karlharden.com/sleeping-with-the-enemy.jpg</image:loc><image:title>Sleeping with the Enemy / Enemy at the Gate</image:title></image:image></url>
         <url>
                 <loc>https://karlharden.com/the-hard-working-honest-man.html</loc>
