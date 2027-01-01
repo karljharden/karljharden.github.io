@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        <url>
+                <loc>https://karlharden.com/the-hard-working-honest-man.html</loc>
+                        <lastmod>2027-01-01</lastmod>
+                <image:image>
+                        <image:loc>https://karlharden.com/the-hard-working-honest-man.jpg</image:loc>
+                        <image:title>The
+                                Hard
+                                Working
+                                Honest
+                                Man</image:title>
+                </image:image>
+        </url>
         <url><loc>https://karlharden.com/loyalty-aint-loud.html</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://karlharden.com/loyalty-aint-loud.jpg</image:loc><image:title>Loyalty Ain't Loud</image:title></image:image></url>
         <url><loc>https://karlharden.com/second-chances-dont-knock-twice.html</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://karlharden.com/second-chances-dont-knock-twice.jpg</image:loc><image:title>Second Chances Don't Knock Twice</image:title></image:image></url>
         <url><loc>https://karlharden.com/dont-envy-another-mans-harvest.html</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://karlharden.com/dont-envy-another-mans-harvest.jpg</image:loc><image:title>Don't Envy Another Man's Harvest</image:title></image:image></url>
